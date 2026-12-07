@@ -7,7 +7,7 @@ It is created to practice basic concepts and improve coding skills.
 
 ---
 
-🚀 Languages Used:
+🚀 Languages Used
 
 - Java
 - Python
